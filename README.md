@@ -36,7 +36,7 @@ Or add this entry:
 
 ```xml
 <ItemGroup>
-  <PackageReference Include="SteganographyOnlineCodec" Version="1.0.0" />
+  <PackageReference Include="SteganographyOnlineCodec" Version="1.0.1" />
 </ItemGroup>
 
 ```
@@ -54,7 +54,7 @@ The installation packages have been uploaded to repositories for several popular
 | ![PyPI repository for Python](https://raw.githubusercontent.com/PELock/Steganography-Online-Codec-CSharp/main/img/repo-pypi.png) | Python | Run `pip install steganography-online-codec` | [PyPI](https://pypi.org/project/steganography-online-codec/) | [Sources](https://github.com/PELock/Steganography-Online-Codec-Python) |
 | ![NPM repository for JavaScript and TypeScript](https://raw.githubusercontent.com/PELock/Steganography-Online-Codec-CSharp/main/img/repo-npm.png) | JavaScript, TypeScript | Run `npm i steganography-online-codec` or add `"steganography-online-codec": "latest"` under `dependencies` in `package.json` | [NPM](https://www.npmjs.com/package/steganography-online-codec) | [Sources](https://github.com/PELock/Steganography-Online-Codec-JavaScript) |
 | ![Rust crates.io](https://raw.githubusercontent.com/PELock/Steganography-Online-Codec-CSharp/main/img/repo-crates.png) | Rust | Run `cargo add steganography-online-codec` or add `steganography-online-codec = "1"` to `Cargo.toml` (optional: `git` / `path` for unreleased or vendored builds) | [crates.io](https://crates.io/crates/steganography-online-codec) | [Sources](https://github.com/PELock/Steganography-Online-Codec-Rust) |
-| ![NuGet repository for .NET](https://raw.githubusercontent.com/PELock/Steganography-Online-Codec-CSharp/main/img/nuget_32.svg) | C#, .NET | Run `dotnet add package SteganographyOnlineCodec` or add `<PackageReference Include="SteganographyOnlineCodec" Version="1.0.0" />` inside your `.csproj` (`1.0.0` aligns with published SDK semver; substitute newer semver when adopting updates) | [NuGet](https://www.nuget.org/packages/SteganographyOnlineCodec) | [Sources](https://github.com/PELock/Steganography-Online-Codec-CSharp) |
+| ![NuGet repository for .NET](https://raw.githubusercontent.com/PELock/Steganography-Online-Codec-CSharp/main/img/nuget_32.svg) | C#, .NET | Run `dotnet add package SteganographyOnlineCodec` or add `<PackageReference Include="SteganographyOnlineCodec" Version="1.0.1" />` inside your `.csproj` (`1.0.1` aligns with published SDK semver; substitute newer semver when adopting updates) | [NuGet](https://www.nuget.org/packages/SteganographyOnlineCodec) | [Sources](https://github.com/PELock/Steganography-Online-Codec-CSharp) |
 
 #### Alternative usage
 
